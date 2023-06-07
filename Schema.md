@@ -5,7 +5,7 @@
 
 ## `users`
 
-| column name | data type | details                   |
+| column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 | id               | integer   | not null, primary key     |
 | first_name       | string    | not null,                 |
@@ -27,10 +27,10 @@
 | city        | string    | not null              |
 | state       | string    | not null              |
 | country     | string    | not null              |
-| lat         | decimal   | not null             |
-| lng         | decimal   | not null             |
+| lat         | decimal   | not null              |
+| lng         | decimal   | not null              |
 | name        | string    | not null              |
-| price       | decimal   | not null             |
+| price       | decimal   | not null              |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
@@ -72,7 +72,7 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | reviewId      | integer   | not null, foreign key          |
-| userId       | integer   | not null                       |
+| userId       | integer   | not null                        |
 | url           | string    | not null                       |
 | created_at    | timestamp | not null                       |
 | updated_at    | timestamp | not null                       |
